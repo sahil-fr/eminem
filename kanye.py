@@ -67,7 +67,7 @@ INSTAGRAM_SESSION = os.getenv("INSTAGRAM_SESSION", "").strip()
 inr_payout_states = {}
 
 GROUP_PFP_URL = "https://t.me/ScamsWatchlist/109"
-ASSISTANT_BOT = "@IGPrivxBot" 
+ASSISTANT_BOT = "@middlemavenbot" 
 TOS_LINK = "https://telegra.ph/Middlemaven-TOS-07-29" 
 
 MM_DATA = {
